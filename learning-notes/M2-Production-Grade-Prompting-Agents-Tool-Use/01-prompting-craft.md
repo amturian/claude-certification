@@ -34,6 +34,13 @@ Illustrative JSON Schema fragment:
 
 Schema validity does not guarantee semantic correctness. Validate business rules separately.
 
+## Exam traps
+
+- A long prompt without demonstrations is still zero-shot.
+- A system prompt addresses role, scope and behavior; it is not a universal hallucination fix.
+- Choose examples for a missing pattern, not automatically for an unspecified output format.
+- Natural-language output constraints guide behavior; supported API structured outputs enforce schema compliance, not factual accuracy.
+
 ## Recall
 
 A classifier returns valid JSON but invents labels. What is the smallest prompt repair? What changes if schema compliance must be enforced?

@@ -1,6 +1,6 @@
 # 03 – Tool Schemas Claude Selects Correctly: Definition, Loop, and Calling Patterns
 
-Status: in progress; more lesson material expected.
+Status: draft complete; module-end review pending.
 
 ## Mental model
 
@@ -36,7 +36,7 @@ const results = await Promise.all(calls.map(async call => {
 messages.push({ role: "user", content: results });
 ```
 
-Illustration assumes independent authorized calls and a tool-use response. A production loop needs stop_reason handling, validation, authorization, error handling and iteration limits. Full loop still to be studied.
+Illustration assumes independent authorized calls and a tool-use response. A production loop needs stop_reason handling, validation, authorization, error handling and iteration limits. This is a fragment, not a complete executable agent loop.
 
 ## Tool schema decisions
 
@@ -58,6 +58,18 @@ const orders = await getOrders(customer.id);
 const weather = await Promise.all([getWeather("Paris"), getWeather("London")]);
 ```
 
+## MCP vs manually defined tools
+
+| Approach | Decision rule |
+|---|---|
+| MCP | Reuse a maintained server if it covers the required operations. Check service/API compatibility. |
+| Manual schemas | Use when no suitable server exists or specialized operations/descriptions are needed. |
+| Both | Reuse existing integrations and add specialized tools where needed. |
+
+The course distinguishes remote MCP servers supported by the Claude API MCP Connector from local stdio servers, which require a compatible local MCP client (e.g. Claude Desktop or Claude Code). A custom application may also implement its own MCP client. Direct API connector access is not the same as a local client connection.
+
+Tool allowlisting/denylisting via MCPToolset narrows the available tool set; description tuning improves selection among available tools. These are separate levers. Narrowing tool availability can reduce context overhead, but does not make the remaining tool definitions free. Confirm current connector configuration and supported description customization at final review.
+
 ## Exam traps
 
 - Preserve the full assistant content, not just tool calls.
@@ -66,4 +78,4 @@ const weather = await Promise.all([getWeather("Paris"), getWeather("London")]);
 - A request for multiple calls is not the same as actual concurrent execution.
 - Required parameters should not be used to manufacture missing information.
 
-Source: learner-provided M2 Tool Schemas tables; original summaries and tutoring examples. Official documentation to verify at review: https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+Source: learner-provided M2 Tool Schemas and MCP decision tables; original summaries and tutoring examples. Official documentation to verify at review: https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview

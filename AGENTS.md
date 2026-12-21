@@ -25,7 +25,7 @@ Help the learner prepare efficiently for Claude Certified Developer – Foundati
 ## Notes and Git workflow
 
 - One module folder; one Markdown file per actual lesson. Do not invent lesson titles or split an unknown syllabus into fake lessons.
-- Draft notes incrementally as material arrives. At module end, review all drafts with the learner, remove duplication, correct technical details, and commit reviewed notes. Publish completed drafts earlier if requested.
+- Draft notes incrementally as material arrives. At module end, review all drafts with the learner, remove duplication, correct technical details, and commit reviewed notes. At the end of each study day, when the learner requests the daily save, commit all new or updated lesson drafts and the current study state together. Keep drafts marked as such until module-end review. Do not imply automatic background commits.
 - Write notes in English; explain in Romanian or English as useful. Keep them scan-friendly: TL;DR, compact tables, decision rules, exam traps, small examples and a few recall prompts, only where relevant.
 - Preserve the meaning of useful course tables through original paraphrases. Never publish restricted course screenshots, verbatim proprietary text, exam questions, private assessment details, API keys or internal employer information in this public repo.
 - Use official sources for exam coverage and technical verification; distinguish supplied lesson content, inference, and independently verified claims.

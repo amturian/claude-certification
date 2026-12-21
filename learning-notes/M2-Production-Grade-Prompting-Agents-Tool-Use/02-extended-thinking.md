@@ -24,6 +24,13 @@ Next request -> original assistant blocks + user tool_result
 
 The signature protects integrity; redacted blocks are opaque and must also remain unchanged. Do not confuse context pruning with permission to modify protocol-required blocks. Model-specific thinking behavior and handling of earlier completed turns should be checked against current documentation.
 
+## Decision rules
+
+- Model choice and thinking effort are separate decisions.
+- Use only the reasoning effort justified by task complexity and quality requirements.
+- For multi-tool planning, budget for the reasoning needed to choose and sequence actions; avoid unnecessary reasoning on mechanical subtasks.
+- Redacted thinking is opaque, not disposable. Preserve signed blocks in the active tool-use continuation.
+
 ## Recall
 
 Why is dropping a signed thinking block during a tool-use continuation not a valid context optimization?
