@@ -29,6 +29,18 @@ Living reference of tutoring heuristics, not official exam rules.
 - Files API avoids repeated byte transmission, not inference token costs. One-off image → base64; stable public URL → URL; reused file → Files API.
 - Immediate response → standard Messages API; offline workload → consider Message Batches API. A loop over synchronous calls is not batch API processing.
 
+## Payload, context and pricing are different
+
+| Mechanism | Primary optimization |
+|---|---|
+| Files API | Transfer fewer bytes by uploading once and referencing the file |
+| Prompt caching | Reduce repeated input processing cost/latency on eligible cache hits; not context size |
+| Compaction | Reduce context tokens by condensing history |
+| Image resizing | Reduce visual tokens, subject to readability and model limits |
+| Message Batches API | Lower inference pricing for offline workloads; delayed results |
+
+Ingestion (base64, URL, file_id) and processing (standard Messages API, Batches API) are independent choices. Beta does not mean unusable; check required opt-in headers and supported platforms in current documentation.
+
 ## Agent code debugging checklist
 
 | Layer | What to verify |

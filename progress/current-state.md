@@ -3,12 +3,12 @@
 Updated: 2026-12-24 (based on the latest recorded M2 study session).
 
 - M1: studied; retention review pending. Module summary provisional.
-- M2: eight instructional objectives studied and cumulative recall assessment performed; final platform completion not independently confirmed. Lesson drafts saved; technical review pending.
-- M3–M5: no completion recorded.
+- M2: eight instructional objectives studied and cumulative recall assessment performed; platform progress reported as 100%. Lesson drafts saved; technical review pending.
+- M3: starting next; M4–M5: not started.
 
 ## Resume
 
-Begin with a targeted M2 review, then proceed to M3. Suggested study allocation: tool-use loop reconstruction and independent/dependent calls (20 min), memory scope and subagent inheritance (10 min), context strategies (5 min), multimodal payload versus token costs and batch selection (5 min), stop reasons and deterministic limits (5 min). Use fresh examples and unaided recall before feedback. Revisit streaming interruption and structured output enforcement as needed.
+Proceed to M3 now; return to M2 in a later spaced review. Suggested review allocation: tool-use loop reconstruction and independent/dependent calls (20 min), memory scope and subagent inheritance (10 min), context strategies (5 min), multimodal payload versus token costs and batch selection (5 min), stop reasons and deterministic limits (5 min). Use fresh examples and unaided recall before feedback. Revisit streaming interruption and structured output enforcement as needed. Multimodal distinctions have been explained again; test them later without hints, including bytes vs tokens and Files API vs caching. Keep the tool-use protocol and memory scope high priority.
 
 ## Preparation order
 
