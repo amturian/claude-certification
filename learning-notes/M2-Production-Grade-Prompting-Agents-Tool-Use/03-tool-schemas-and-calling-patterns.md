@@ -58,6 +58,17 @@ const orders = await getOrders(customer.id);
 const weather = await Promise.all([getWeather("Paris"), getWeather("London")]);
 ```
 
+## Parallel calling is not CPU parallelism
+
+- Model: can emit several independent tool_use blocks in one assistant turn.
+- Application: may execute safe independent calls concurrently; Promise.all aggregates promises and does not create CPU threads or guarantee parallelism.
+- Protocol: return all matching results together in the next user message, even if execution was sequential.
+- If a second tool needs a value that only the first result provides, make a later model turn with the result before requesting the dependent call.
+
+Reconstruct from memory: user request → assistant full content with tool_use IDs → application executes → user content containing all tool_result blocks with matching tool_use_id values → next API request.
+
+Include explicit exclusion conditions in descriptions of overlapping tools.
+
 ## MCP vs manually defined tools
 
 | Approach | Decision rule |

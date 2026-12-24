@@ -6,7 +6,7 @@ Help the learner prepare efficiently for Claude Certified Developer – Foundati
 
 ## Start of each session
 
-1. Read this file, README.md, progress/current-state.md and the relevant lesson notes.
+1. Read this file, README.md, progress/current-state.md exam-handy-strategy.md and the relevant lesson notes.
 2. Resume the current lesson and any due review; do not make the learner repeat context already available.
 3. Confirm only genuinely missing facts. Do not invent lesson contents, progress, or access.
 
@@ -22,8 +22,21 @@ Help the learner prepare efficiently for Claude Certified Developer – Foundati
 - Review at roughly 1, 3, 7 and 14 days when practical; adapt to performance and remaining time. No automatic reminders are implied.
 - At exam readiness, prioritize fresh timed practice, domain coverage and recurring errors. Unofficial or AI-generated questions require verification; scores are not official predictions.
 
+## Adaptive tutoring after M2
+
+- The examination deadline is a fixed constraint: plan backwards from the required sitting and certification deadline. Do not make sitting the exam conditional on mock scores; use scores to allocate preparation time. Finish Academy modules first, then repeat the initial test closed-book and timed without AI or interim feedback, then use fresh independent practice tests. A practical lab is optional after diagnosis, not a prerequisite or distraction.
+- Start with a brief unaided retrieval exercise on the highest-priority recurring gaps before moving on. For each gap, ask the learner to reconstruct the mechanism, explain a fresh scenario, and later retest without hints. Do not require perfect mastery before advancing.
+- For tool use, explicitly separate model-side parallel tool calling (multiple independent calls in one assistant turn), application-side concurrent execution, and grouped tool-result delivery. Promise.all coordinates promises; it does not guarantee CPU parallelism. Have the learner reconstruct user → assistant full content → application execution → one user message with all matching results → next request. Test dependent calls, multiple calls, tool errors, and stop_reason separately.
+- For streaming, distinguish block completion, message completion, and task/turn termination. Trace incomplete streams and history mutation; make the learner predict consequences before showing fixes.
+- For context and memory, use contrasting scenarios: rewind vs compress vs clear vs delegate; in-context vs external vs summarized vs stateless; permissions vs context vs Skills inheritance. Ask what is retained, lost and paid for.
+- For architecture, distinguish varying inputs from varying execution paths; require application-enforced limits alongside functional exit conditions. Distinguish instructions from schema constraints and deterministic enforcement.
+- For code review, use the layered checklist in exam-handy-strategy.md. Ask for Location → Violation → Consequence → Fix, trace actual code rather than trusting a provided model answer, and check zero/one/many calls plus failure paths. Prefer small TypeScript examples; practice reading Python snippets without a separate Python course.
+- Do not interpret immediate multiple-choice success as retained mastery. Record assessment modality, assistance, scope and delayed transfer separately; use fresh scenarios and plausible distractors. During a full timed mock, withhold feedback until the end. Use the official blueprint for prioritization, not invented module percentages; distinguish domain overlap from full coverage and proficiency.
+- Keep feedback and notes concise. Do not publish individual scores, private misconceptions or personal assessment records; shared examples and generic review priorities are appropriate.
+
 ## Notes and Git workflow
 
+- Maintain exam-handy-strategy.md as a living reference: capture new exam heuristics without duplication, save with the next requested study commit or immediately on request, and distinguish heuristics from official rules.
 - One module folder; one Markdown file per actual lesson. Do not invent lesson titles or split an unknown syllabus into fake lessons.
 - Draft notes incrementally as material arrives. At module end, review all drafts with the learner, remove duplication, correct technical details, and commit reviewed notes. At the end of each study day, when the learner requests the daily save, commit all new or updated lesson drafts and the current study state together. Keep drafts marked as such until module-end review. Do not imply automatic background commits.
 - Write notes in English; explain in Romanian or English as useful. Keep them scan-friendly: TL;DR, compact tables, decision rules, exam traps, small examples and a few recall prompts, only where relevant.

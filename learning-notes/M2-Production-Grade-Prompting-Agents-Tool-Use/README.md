@@ -1,11 +1,19 @@
 # M2 – Production-Grade Prompting, Agents & Tool-use
 
-| Lesson | Status |
-|---|---|
-| [01 – Prompting Craft](01-prompting-craft.md) | Draft complete |
-| [02 – Extended Thinking](02-extended-thinking.md) | Draft complete |
-| [03 – Tool Schemas Claude Selects Correctly](03-tool-schemas-and-calling-patterns.md) | Draft complete |
-| [04 – Streaming Responses](04-streaming-responses.md) | Draft complete |
-| [05 – Context Engineering](05-context-engineering.md) | Draft complete |
+Instructional content studied; targeted review and technical verification pending.
 
-Review all files at module end. Additional lessons will be added when their content is supplied.
+| Lesson | Notes |
+|---|---|
+| 01 Prompting Craft | [Notes](01-prompting-craft.md) |
+| 02 Extended Thinking | [Notes](02-extended-thinking.md) |
+| 03 Tool-use and Schema Design | [Notes](03-tool-schemas-and-calling-patterns.md) |
+| 04 Streaming Responses | [Notes](04-streaming-responses.md) |
+| 05 Context Engineering | [Notes](05-context-engineering.md) |
+| 06 Agent Construction | [Notes](06-agent-construction.md) |
+| 07 Agent Memory | [Notes](07-agent-memory.md) |
+| 08 Cumulative Debug Task | [Notes](08-cumulative-debug-task.md) |
+| 09 Multimodal and Batch Ingestion | [Notes](09-multimodal-and-batch-ingestion.md) |
+
+[Module recap](module-recap.md) · [Exam strategy](../../exam-handy-strategy.md)
+
+All notes are drafts, not official course material. Verify technical details before marking reviewed.

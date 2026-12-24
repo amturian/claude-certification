@@ -1,0 +1,52 @@
+# Exam Handy Strategy
+
+Living reference of tutoring heuristics, not official exam rules.
+
+## Decode the wording
+
+| Wording | What to look for |
+|---|---|
+| Most directly | Root cause, not a workaround |
+| Best | Meets all requirements |
+| Guarantee | Structural or programmatic enforcement within its actual scope |
+| Minimize | Optimize the specified metric |
+| First | Appropriate initial action |
+| NOT | Identify the exception |
+
+## Architecture and API decision rules
+
+- Unpredictable input does not imply unpredictable execution. Predefined branches can be workflows; model-directed exploration is agentic.
+- Instructions guide; schemas enforce structure, not semantic truth. JSON outputs constrain final responses; strict tool use constrains arguments.
+- Parallel tool calling is multiple independent requests in one assistant turn; concurrent execution is an application decision. Promise.all does not guarantee CPU parallelism.
+- Preserve the full assistant content, match every tool_result to its tool_use ID, group results in the following user message.
+- Block complete is not message complete; message complete is not task complete. Check message_stop and then stop_reason.
+- Rewind → pruning; continue same task → compaction; unrelated task → clearing; self-contained exploration → subagent.
+- Context capacity is not cost efficiency. Caching reduces repeated processing cost, compaction reduces context size, storage provides persistence.
+- Memory: independent jobs → stateless; temporary state → in-context; exact durable state → external storage; compressed prior conversations → summarized memory.
+- Always-needed project instructions → CLAUDE.md; task-specific expertise → Skill; temporary instructions → in-context.
+- Per course: subagents isolate history, inherit permission context, and need explicit Skill configuration when required. Verify runtime specifics.
+- HITL before irreversible actions; deterministic iteration/time/token/cost limits independently of model termination.
+- Files API avoids repeated byte transmission, not inference token costs. One-off image → base64; stable public URL → URL; reused file → Files API.
+- Immediate response → standard Messages API; offline workload → consider Message Batches API. A loop over synchronous calls is not batch API processing.
+
+## Agent code debugging checklist
+
+| Layer | What to verify |
+|---|---|
+| Schema | Purpose, selection and exclusion conditions, output and argument requirements |
+| Streaming | Terminal event verified before committing history; required content and signatures preserved |
+| Context | Roles, ordering, matching IDs, full assistant content, grouped results |
+| Memory | Growth across sessions, persistence, selective retrieval |
+| Orchestration | Stop reasons, error handling, independent exit limits |
+| Safety | Authorization and approval before risky actions |
+
+**Answer format: Location → Violation → Consequence → Fix.**
+
+Trace state mutations; check whether flags are consumed and filters remove required blocks. Simulate zero, one and multiple tool calls, interrupted streams, errors and repeated sessions. Verify the reference answer against the actual code. Do not infer a precise context exhaustion point without token counts and model limits.
+
+## Mock exam technique
+
+- Repeated questions measure progress but may reflect familiarity; fresh timed questions carry more weight.
+- During timed mocks, do not consult notes or AI and do not receive feedback until completion.
+- Mark uncertainty and revisit flagged items if time permits. Read the actual constraints before choosing a plausible architecture.
+- Official domain weights are not module weights. Coverage is not mastery; recognition is not unaided recall.
