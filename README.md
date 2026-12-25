@@ -16,7 +16,7 @@ The goal is first-attempt readiness, with a high target on fresh independent pra
 |---|---|
 | [M1 – MSO Foundations](learning-notes/M1-MSO-Foundations/) | Completed; retention review pending |
 | [M2 – Production-Grade Prompting, Agents & Tool-use](learning-notes/M2-Production-Grade-Prompting-Agents-Tool-Use/) | Completed on platform; retention and technical review pending |
-| [M3 – Claude Code, MCP & Integration](learning-notes/M3-Claude-Code-MCP-Integration/) | Starting |
+| [M3 – Claude Code, MCP & Integration](learning-notes/M3-Claude-Code-MCP-Integration/) | In progress; four teaching sections documented |
 | [M4 – Production Engineering, Evals, and Security](learning-notes/M4-Production-Engineering-Evals-Security/) | Not started |
 | [M5 – Accelerators and IP Contribution](learning-notes/M5-Accelerators-IP-Contribution/) | Not started |
 

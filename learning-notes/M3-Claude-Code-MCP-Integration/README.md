@@ -1,3 +1,14 @@
 # M3 – Claude Code, MCP & Integration
 
-Status: not started. Add one Markdown file per actual lesson as material is supplied.
+Draft notes; runtime details and course discrepancies require technical verification.
+
+| Lesson | Status |
+|---|---|
+| [Permission Modes & Human Gates](01-permission-modes-and-human-gates.md) | Draft; partial course material |
+| [Durable Project Context](02-durable-project-context.md) | Draft |
+| [Packaging Workflows](03-packaging-workflows.md) | Draft; some runtime tabs missing |
+| [MCP Servers](04-mcp-servers.md) | Draft; some transport tabs missing |
+| Enterprise Integration | Material not supplied |
+| Cumulative Integration Task | Material not supplied |
+
+[Recall and lab plan](module-recap.md)

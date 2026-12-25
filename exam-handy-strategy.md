@@ -56,6 +56,18 @@ Ingestion (base64, URL, file_id) and processing (standard Messages API, Batches 
 
 Trace state mutations; check whether flags are consumed and filters remove required blocks. Simulate zero, one and multiple tool calls, interrupted streams, errors and repeated sessions. Verify the reference answer against the actual code. Do not infer a precise context exhaustion point without token counts and model limits.
 
+## M3 configuration and integration decisions
+
+- Permission mode sets baseline approval behavior; rules refine individual actions; sandbox limits access. No prompts can mean deny (dontAsk) or bypass (bypassPermissions): distinguish them.
+- Universal instructions: CLAUDE.md. Path-specific guidance: rules with paths frontmatter, not folder placement. On-demand procedure: Skill. Deterministic action: hook. Delegated isolated investigation: subagent.
+- PreToolUse can block before execution (exit 2 for command hook); PostToolUse cannot undo execution. Check hook coverage rather than assuming a written instruction is enforced.
+- Explicit-only Skill: disable-model-invocation. Installable versioned bundle: plugin. Distribution catalog: marketplace. Allowlisting sources is not registering them; extraKnownMarketplaces registers them.
+- Project script: CLAUDE_PROJECT_DIR; bundled plugin script: CLAUDE_PLUGIN_ROOT. Bundle dependencies, document required environment variables and test clean installation.
+- MCP transport is communication; scope is configuration distribution. A shared stdio launch configuration is not a shared running process.
+- MCP tool exposure is not execution permission. Keep credentials out of version control; revoke/rotate exposed secrets.
+- Prompt cache breakpoint marks the end of a stable prefix (tools, system, messages). Cache hits reduce repeated processing cost, not context occupancy.
+- Retrieval failures: chunking, matching (semantic vs lexical), assembly. Choose indexed retrieval or iterative search based on freshness, workload and trade-offs.
+
 ## Mock exam technique
 
 - Repeated questions measure progress but may reflect familiarity; fresh timed questions carry more weight.

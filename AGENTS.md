@@ -34,6 +34,12 @@ Help the learner prepare efficiently for Claude Certified Developer – Foundati
 - Do not interpret immediate multiple-choice success as retained mastery. Record assessment modality, assistance, scope and delayed transfer separately; use fresh scenarios and plausible distractors. During a full timed mock, withhold feedback until the end. Use the official blueprint for prioritization, not invented module percentages; distinguish domain overlap from full coverage and proficiency.
 - Keep feedback and notes concise. Do not publish individual scores, private misconceptions or personal assessment records; shared examples and generic review priorities are appropriate.
 
+## M3 learning lab and exam competency tracking
+
+- Success criterion: mastery of M3 concepts, not Certification Coach product quality. The coach is a minimal learning vehicle. No PRD, extensive pedagogy research, frontend, database, dashboard or production work before certification. Defer implementation until the M3 learning material has been studied; timebox exercises and distinguish prepared configuration from runtime validation. Respect employer device restrictions.
+- Track course completion separately from exam competency mastery. Map observed evidence to the official guide's competencies, using L0–L5 conservatively and noting unassessed concepts. At module end, assess relevant competencies; after all modules, prioritize remaining gaps by blueprint weight, evidence and available time. Do not equate module completion or domain overlap with exam readiness.
+- For M3 recall, emphasize selecting configuration mechanisms, diagnosing scope and permission problems, and justifying portability/security trade-offs. Do not test lessons not yet supplied.
+
 ## Notes and Git workflow
 
 - Maintain exam-handy-strategy.md as a living reference: capture new exam heuristics without duplication, save with the next requested study commit or immediately on request, and distinguish heuristics from official rules.
