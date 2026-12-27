@@ -34,3 +34,7 @@ Instructions influence behavior; correctly configured hooks enforce their covere
 Course says Explore and Plan subagents skip CLAUDE.md and git status, general-purpose loads both; custom agents need explicit Skills in frontmatter. Isolated conversation history is not the same as permission isolation. Verify current runtime details.
 
 References: https://code.claude.com/docs/en/memory ; https://code.claude.com/docs/en/hooks ; https://code.claude.com/docs/en/sub-agents
+
+## Evidence-based AI code review (module recap)
+
+Verify findings grounded in the diff against the cited lines. Treat claims about runtime effects, external services and dependencies as hypotheses until tests or other evidence support them. Supply project conventions to improve review relevance; put human approval before hard-to-reverse actions. A reviewer proposes findings, not an authorization to implement them.

@@ -68,6 +68,19 @@ Trace state mutations; check whether flags are consumed and filters remove requi
 - Prompt cache breakpoint marks the end of a stable prefix (tools, system, messages). Cache hits reduce repeated processing cost, not context occupancy.
 - Retrieval failures: chunking, matching (semantic vs lexical), assembly. Choose indexed retrieval or iterative search based on freshness, workload and trade-offs.
 
+## Enterprise and artifact correction
+
+- OAuth callback mismatch: compare exact environment callback with provider registration; separate staging/production identities where required; validate before release.
+- Leaked secret: revoke/rotate, investigate exposure, externalize value. Deleting a commit is not revocation.
+- Audit after action, enforce before action. Redact logs and verify coverage; region endpoint alone does not establish residency.
+- Review findings grounded in actual diff; validate runtime claims with tests before acting.
+- After editing config, compare every original requirement with resulting artifact. Retain valid rules and use supported interpolation (not literal env.NAME).
+- Place cache breakpoints by change cadence; longer TTL does not fix a changing prefix.
+
+## Mandatory assessment planning
+
+Use the official guide and objective map before generating questions. Assess fresh application and artifact correction, not just recognition. Review errors by cause (concept, syntax, requirement omission, careless reading, unsupported inference), then delayed transfer. See exam-traps.md and quick-exam-guide.md.
+
 ## Mock exam technique
 
 - Repeated questions measure progress but may reflect familiarity; fresh timed questions carry more weight.

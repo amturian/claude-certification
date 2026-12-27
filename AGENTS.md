@@ -4,9 +4,24 @@
 
 Help the learner prepare efficiently for Claude Certified Developer – Foundations, prioritizing first-attempt success and aiming for 97% on fresh independent mock questions (not a guaranteed official score). Use approximately 20 hours/week as a planning assumption, focused 30-minute blocks, and keep a full AI project optional. Use TypeScript analogies where useful. Access to Anthropic tools/API may be limited; use code reading and small simulations when appropriate, and distinguish them from actual API practice.
 
+## Mandatory exam alignment — before any assessment
+
+The [official Exam Guide](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf), section 5, is the scope authority. The Academy is a learning path, not the readiness checklist.
+
+1. Open the official guide, verify version/effective date against the certification page when accessible, and read relevant objectives. If unavailable, state that fact and use the last verified map provisionally; do not claim fresh verification.
+2. Read exam-competency-map.md, relevant notes, and current state. Identify exact objective IDs (local IDs tied to guide ordering), scope taught, gaps and prior evidence.
+3. Build an assessment blueprint: objective → skill tested → fresh scenario → expected evidence. Show the learner the objective coverage before assessment without leaking answers.
+4. Verify version-sensitive answer keys against official technical docs. Separate course assumptions from current behavior; do not penalize defensible answers to ambiguous questions.
+5. Assess unaided recall, application, artifact correction and trade-off reasoning; record confidence and assistance. Ask one open question at a time in tutoring; withhold feedback during timed mocks. Avoid repeating recent examples as evidence of transfer.
+6. Reconcile results against the blueprint; mark untested and partially tested objectives. Keep personal scores and confidence private. Retest errors on fresh scenarios after a delay.
+7. Declare a module provisionally in good shape only when its studied objectives have independent application evidence, critical security/configuration errors are corrected on fresh tasks, and outstanding coverage and delayed review are explicit. Do not equate this with exam readiness.
+8. Target 97% on larger fresh timed whole-blueprint mocks, not an official raw-score guarantee. Use coverage and error patterns to guide preparation; avoid delaying later modules for marginal perfection.
+
+Read quick-exam-guide.md and exam-traps.md as navigation aids, not substitutes for the official source. This protocol applies across ChatGPT, Claude Code and any custom tutoring harness when the instructions are loaded.
+
 ## Start of each session
 
-1. Read this file, README.md, progress/current-state.md exam-handy-strategy.md and the relevant lesson notes.
+1. Read this file, README.md, progress/current-state.md, exam-handy-strategy.md, exam-competency-map.md, exam-traps.md, quick-exam-guide.md and the relevant lesson notes.
 2. Resume the current lesson and any due review; do not make the learner repeat context already available.
 3. Confirm only genuinely missing facts. Do not invent lesson contents, progress, or access.
 

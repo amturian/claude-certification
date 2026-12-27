@@ -16,11 +16,22 @@ The goal is first-attempt readiness, with a high target on fresh independent pra
 |---|---|
 | [M1 – MSO Foundations](learning-notes/M1-MSO-Foundations/) | Completed; retention review pending |
 | [M2 – Production-Grade Prompting, Agents & Tool-use](learning-notes/M2-Production-Grade-Prompting-Agents-Tool-Use/) | Completed on platform; retention and technical review pending |
-| [M3 – Claude Code, MCP & Integration](learning-notes/M3-Claude-Code-MCP-Integration/) | In progress; four teaching sections documented |
+| [M3 – Claude Code, MCP & Integration](learning-notes/M3-Claude-Code-MCP-Integration/) | Teaching and cumulative task studied; final completion and mastery validation pending |
 | [M4 – Production Engineering, Evals, and Security](learning-notes/M4-Production-Engineering-Evals-Security/) | Not started |
 | [M5 – Accelerators and IP Contribution](learning-notes/M5-Accelerators-IP-Contribution/) | Not started |
 
-See [AI tutor instructions](AGENTS.md), [current study state](progress/current-state.md), and [Exam Handy Strategy](exam-handy-strategy.md).
+## Exam preparation hub
+
+| Resource | Purpose |
+|---|---|
+| [Official Exam Guide](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | Authoritative scope |
+| [Competency map](exam-competency-map.md) | Objective-level coverage and gaps |
+| [Quick exam guide](quick-exam-guide.md) | Fast reference |
+| [Exam strategy](exam-handy-strategy.md) | Reasoning and debugging |
+| [Exam traps](exam-traps.md) | Common near misses |
+| [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | Shared tutoring protocol |
+| [Tutor system prompt template](prompts/tutor-system-prompt.md) | Custom harness setup |
+| [Current study state](progress/current-state.md) | Resume point |
 
 ## Notes convention
 

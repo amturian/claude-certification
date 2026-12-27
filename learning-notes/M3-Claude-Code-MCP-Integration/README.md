@@ -8,7 +8,7 @@ Draft notes; runtime details and course discrepancies require technical verifica
 | [Durable Project Context](02-durable-project-context.md) | Draft |
 | [Packaging Workflows](03-packaging-workflows.md) | Draft; some runtime tabs missing |
 | [MCP Servers](04-mcp-servers.md) | Draft; some transport tabs missing |
-| Enterprise Integration | Material not supplied |
-| Cumulative Integration Task | Material not supplied |
+| [Enterprise Integration](05-enterprise-integration.md) | Draft |
+| [Cumulative Integration Task](06-cumulative-integration-task.md) | Consolidated original lessons learned |
 
-[Recall and lab plan](module-recap.md)
+[Module recap and validation plan](module-recap.md) · [Exam competency map](../../exam-competency-map.md)
