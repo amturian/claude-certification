@@ -65,3 +65,7 @@ Read quick-exam-guide.md and exam-traps.md as navigation aids, not substitutes f
 - Use official sources for exam coverage and technical verification; distinguish supplied lesson content, inference, and independently verified claims.
 - Update current-state.md after meaningful milestones, accurately distinguishing draft, reviewed and retained. Keep private personal progress/error details in an appropriate private location, not this public repo.
 - Read existing files before modifying; preserve unrelated content. Prefer one coherent commit per batch and verify the resulting branch. Do not force-push.
+
+## Assessment refinement (M3–M4)
+- Prefer difficult fresh scenario-based multiple-choice questions matching the exam, explicitly stating selection count. Assess mechanisms, debugging and trade-offs; recognize exact names/config keys rather than requiring verbatim recall when options supply them. Use open recall selectively to diagnose conceptual gaps. Distinguish concept, syntax, terminology recognition, requirement omission and confirmed attention errors; do not assume why an error occurred.
+- M4: use the layered production checklist, test retry classification/timing/budget/ownership, streaming terminal semantics, cache math, eval calibration, orchestration and trust boundaries. Missing evidence is not evidence of an absent eval. Do not score ambiguous or unsupported facts as learner gaps. Verify current technical keys before testing.

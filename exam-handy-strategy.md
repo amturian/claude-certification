@@ -87,3 +87,21 @@ Use the official guide and objective map before generating questions. Assess fre
 - During timed mocks, do not consult notes or AI and do not receive feedback until completion.
 - Mark uncertainty and revisit flagged items if time permits. Read the actual constraints before choosing a plausible architecture.
 - Official domain weights are not module weights. Coverage is not mastery; recognition is not unaided recall.
+
+## M4 production decision checklist
+
+| Layer | Ask |
+|---|---|
+| Eval | Representative cases? Appropriate grader? Human calibration? Regression gate? |
+| Testing/tracing | Which seam failed? Location vs root cause? |
+| Retry | Classification, retry-after, backoff/cap/jitter, budget, ownership? |
+| Model | Quality floor, total task cost, latency, release regression? |
+| Cost | Per-call usage including cache, latency, failures; dominant driver? |
+| Orchestration | Independent operations or independent reasoning? Global/worker limits? |
+| Security | Untrusted data crossing authority boundary? Deterministic enforcement, scoped identity, secrets, audit? |
+
+- Retry only safe transient operations. Respect provider wait or stop if deadline cannot accommodate it. No sleep after last attempt. SDK × app retries can multiply.
+- Cache calculation: one write plus hits; compare with uncached prefix cost, account for misses and other tokens. Breakpoints by change cadence. Offline batch can combine with caching.
+- Choose fixed application-owned paths if dynamic input is unnecessary. Verify every privileged execution route, including direct application writes. Audit blocked and executed actions.
+- Don't infer an absent test suite from a runtime function. Distinguish evidence, hypothesis and missing context. Read selection count; choose fixes that satisfy all constraints, not merely plausible improvements.
+- Prefer fresh scenario MCQs; exact terminology recognition is sufficient when options supply names. Retest mechanisms after delay; separate syntax/terminology/attention from concept errors.

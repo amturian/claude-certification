@@ -31,3 +31,34 @@ Original heuristics, not an official answer bank. Verify version-sensitive detai
 | Batch API is Promise.all | Different processing service and latency |
 | Valid JSON proves factual accuracy | Schema is structural; verify semantic content |
 | Course completion proves exam mastery | Objective-level fresh evidence required |
+
+## M4 additions
+
+| Tempting mistake | Better reasoning |
+|---|---|
+| Manual demos prove quality | Representative graded cases and holdout regression gate |
+| JSON valid means answer correct | Separate structural and semantic checks |
+| LLM judge is objective | Calibrate against human labels and measure agreement |
+| Average unchanged means no regression | Inspect cases and categories |
+| Parser exception proves parser bug | Trace payload and contract to root cause |
+| No eval inside runtime function means no eval exists | Inspect test/CI evidence |
+| Retry every exception immediately | Classify transient vs terminal; bounded delays |
+| Fixed sleep is complete backoff | Honor retry-after; exponential, capped, jittered fallback |
+| SDK retries plus app retries are additive | Nested attempts can multiply |
+| Timeout means operation did not happen | Side effects may already have occurred; idempotency |
+| Empty tool result is safe on failure | Explicit is_error and matching tool ID |
+| HTTP 200 means task succeeded | Check stop_reason and content |
+| max_tokens caps whole workflow | Separate aggregate budgets |
+| Highest tier always best | Eval against quality, latency and cost constraints |
+| Lower token price guarantees cheaper task | Measure total execution and downstream errors |
+| Cache always saves | Writes cost more; reuse and exact prefixes matter |
+| Batch and cache mutually exclusive | Can combine if supported and hits occur |
+| More workers automatically better | Independent reasoning and measured benefit |
+| Parallel API calls require subagents | Deterministic concurrency can suffice |
+| 15x is a universal agent multiplier | Reported research observation, not formula |
+| Optimize bill before reliability | Define reliability floor first |
+| Untrusted page may choose write path | Data cannot authorize privileged action |
+| startsWith validates filesystem containment | Canonical boundary and runtime protection |
+| Hook protects every execution route | Verify actual tool and application coverage |
+| Secret in environment ensures least privilege | Storage and authorization are distinct |
+| Audit only successful actions | Record denied attempts and outcomes, redact secrets |
