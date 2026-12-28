@@ -17,3 +17,7 @@ Read the current official guide and M4 assessment blueprint before testing. Use 
 Complete Academy modules, repeat the initial mock closed-book and timed without AI or interim feedback, then use fresh independent practice tests and target remaining gaps. Reserve final days for timed simulations and exam preparation. Sitting the exam within the required deadline is fixed; results guide study allocation, not whether to sit. A hands-on benchmark lab or coach is optional after diagnosis.
 
 Review dates are flexible; no automatic reminders or background commits. Keep individual assessment scores and private records outside this public repository. Verify current API/model details against official documentation before marking drafts reviewed.
+
+## Assessment calibration
+
+M4 course completion is separate from mastery. Initial scenario rounds provide preliminary evidence only; assessment design requires stronger discrimination and coverage before provisional mastery validation. Apply the revised quality gate, then targeted fresh diagnostics of layered caching, cost math, workflow budgets and model routing, followed by technically specific coverage checks as time permits. Personal results remain private. Older Architect practice questions are not the Developer blueprint.

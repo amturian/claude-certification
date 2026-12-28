@@ -105,3 +105,10 @@ Use the official guide and objective map before generating questions. Assess fre
 - Choose fixed application-owned paths if dynamic input is unnecessary. Verify every privileged execution route, including direct application writes. Audit blocked and executed actions.
 - Don't infer an absent test suite from a runtime function. Distinguish evidence, hypothesis and missing context. Read selection count; choose fixes that satisfy all constraints, not merely plausible improvements.
 - Prefer fresh scenario MCQs; exact terminology recognition is sufficient when options supply names. Retest mechanisms after delay; separate syntax/terminology/attention from concept errors.
+
+## Assessment integrity
+
+- Use the official Developer blueprint and samples for scope and style. Older Architect practice material can inspire competing mechanisms and scenario classification, but cannot calibrate current live difficulty or format.
+- Distinguish item score from evidence strength. Easy elimination and repeated principles are weak evidence of application. Prefer plausible near-miss fixes, real trace/config/code diagnosis, and root-cause discrimination.
+- Check the question before judging the learner: one defensible keyed set, complete premises, technically verified alternatives, no answer cues. Exclude defective items transparently. Keep incorrect, uncertain and unanswered results distinct; confirm error causes by follow-up.
+- Report tested subskills, missing scope and evidence quality; use independent fresh timed mocks for readiness. Do not invent timing or passing probabilities.

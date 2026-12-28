@@ -69,3 +69,7 @@ Coverage is taught scope, not mastery. Local IDs retain existing ordering. Sourc
 | 8.3 | Limited | Tool vs subagent distinction; capability selection M3 |
 
 Priority fresh scenarios: 4.1/4.2, 5.2/5.3, 7.1/7.2/7.3, 2.4, 2.1, 1.1/1.3 and 8.1. Label uncovered subskills rather than scoring them as taught. Use scenario MCQs with explicit selection count and no hints during assessment. Map each item to subskill and evidence; check official docs before grading. No mastery inferred from lesson completion. M3 provisional application validation does not close delayed-review or uncovered subskills.
+
+## Evidence quality
+
+Coverage labels describe teaching, not demonstrated competence. Prior narrow or easily eliminated MCQs are preliminary evidence. The revised assessment quality gate requires at least two distinct unaided discriminating application observations per subskill for provisional L3, with mechanism explanation or artifact/trace diagnosis where appropriate. Preserve untested and contrary evidence. Review failure-mode differentiation, representative eval design and technical security configuration where within the current Developer guide; older Architect material is a design comparator only.

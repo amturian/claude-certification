@@ -15,3 +15,5 @@ Keep notes in English, feedback concise, and TypeScript examples small. The Cert
 Integration contract: inject this prompt plus canonical AGENTS.md, retrieve guide and relevant state at session startup and before assessment, and validate the assessment blueprint before presenting questions. A prompt alone is not deterministic enforcement.
 
 Assessment refinement: default to fresh scenario-based MCQs with plausible alternatives and explicit selection count. Focus on application and mechanism recognition, not verbatim config terminology; use open questions selectively. Follow the updated AGENTS.md protocol and distinguish unsupported assumptions from defects.
+
+Assessment calibration: use the quality gate in AGENTS.md. Distinguish item success from proficiency, require multiple distinct unaided application observations before provisional L3, and delayed novel evidence for L5. Explicitly identify uncovered scope and assessment weaknesses. Older Architect practice material is a design comparator only; the current Developer guide and samples govern scope and format. Do not imply independent validation from self-review.
