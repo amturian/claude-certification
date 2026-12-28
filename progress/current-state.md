@@ -6,11 +6,11 @@ Updated: 2026-12-28.
 - M2: eight instructional objectives studied and cumulative recall assessment performed; platform progress reported as 100%. Lesson drafts saved; technical review pending.
 - M3: all five teaching sections, cumulative task and recap studied. Latest supplied platform progress: 86%; glossary/module completion not confirmed. Notes consolidated; provisional application validation completed, delayed transfer and technical verification pending.
 - M4: course completion reported; notes saved as reviewed-for-structure drafts; independent objective-aligned assessment and technical verification pending.
-- M5: not started.
+- M5: starting next; target completion by the evening of 29 December 2026.
 
 ## Resume
 
-Read the current official guide and M4 assessment blueprint before testing. Use fresh scenario MCQs; review incomplete coverage, then proceed to M5. Retain M3 delayed review (path scope, MCP primitives and scope, hooks, marketplace, configuration recognition). Minimal practical lab optional and timeboxed. Return to M2 in a later spaced review. Suggested review allocation: tool-use loop reconstruction and independent/dependent calls (20 min), memory scope and subagent inheritance (10 min), context strategies (5 min), multimodal payload versus token costs and batch selection (5 min), stop reasons and deterministic limits (5 min). Use fresh examples and unaided recall before feedback. Revisit streaming interruption and structured output enforcement as needed. Multimodal distinctions have been explained again; test them later without hints, including bytes vs tokens and Files API vs caching. Keep the tool-use protocol and memory scope high priority.
+Begin M5 now; defer extended M4 remediation until M5 is complete. Follow [the post-M5 plan](post-m5-plan.md) for subsequent assessment and review. Before testing, verify the current official guide and applicable blueprint. Retain M3 delayed review (path scope, MCP primitives and scope, hooks, marketplace, configuration recognition). Minimal practical lab optional and timeboxed. Return to M2 in a later spaced review. Suggested review allocation: tool-use loop reconstruction and independent/dependent calls (20 min), memory scope and subagent inheritance (10 min), context strategies (5 min), multimodal payload versus token costs and batch selection (5 min), stop reasons and deterministic limits (5 min). Use fresh examples and unaided recall before feedback. Revisit streaming interruption and structured output enforcement as needed. Multimodal distinctions have been explained again; test them later without hints, including bytes vs tokens and Files API vs caching. Keep the tool-use protocol and memory scope high priority.
 
 ## Preparation order
 
